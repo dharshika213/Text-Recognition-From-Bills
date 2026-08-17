@@ -1,1 +1,0 @@
-# Text-Recognition-From-Bills
